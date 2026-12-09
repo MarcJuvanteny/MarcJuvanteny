@@ -10,7 +10,7 @@
 
 📍 Catalonia, Spain · 🌍 Open to relocation (EU) · 🗣️ Catalan · Spanish · English (C1) · Italian
 
-<a href="https://www.linkedin.com/in/marcjuvanteny"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+<a href="https://www.linkedin.com/in/marc-juvanteny"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
 <a href="mailto:marc7253@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" /></a>
 <a href="[PORTFOLIO_URL]"><img src="https://img.shields.io/badge/Portfolio-111111?style=for-the-badge&logo=About.me&logoColor=white" /></a>
 
