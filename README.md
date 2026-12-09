@@ -6,7 +6,7 @@
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1000&color=2F81F7&center=true&vCenter=true&width=600&lines=Full-Stack+AI+Engineer;Designer's+eye.+Developer's+hands.;Building+AI+products+people+enjoy+using" alt="Typing SVG" />
 </a>
 
-**Full-Stack AI Engineer · React, Next.js & TypeScript · RAG & LLM agents · Product Design background**
+**Frontend & AI Engineer · React, Next.js & TypeScript · RAG & LLM agents · Product Design background**
 
 📍 Catalonia, Spain · 🌍 Open to relocation (EU) · 🗣️ Catalan · Spanish · English (C1) · Italian
 
