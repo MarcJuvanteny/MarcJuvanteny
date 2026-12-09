@@ -3,7 +3,7 @@
 # Hi, I'm Marc 👋
 
 <a href="https://github.com/MarcJuvanteny">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1000&color=2F81F7&center=true&vCenter=true&width=600&lines=Full-Stack+AI+Engineer;Designer's+eye.+Developer's+hands.;Building+AI+products+people+enjoy+using" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1000&color=2F81F7&center=true&vCenter=true&width=600&lines=Frontend+AI+Engineer;Designer's+eye.+Developer's+hands.;Building+AI+products+people+enjoy+using" alt="Typing SVG" />
 </a>
 
 **Frontend & AI Engineer · React, Next.js & TypeScript · RAG & LLM agents · Product Design background**
